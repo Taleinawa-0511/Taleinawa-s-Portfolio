@@ -10,8 +10,8 @@ def contact_page():
 
     contacts = [
         ("Email", "225067234@students.na", "mailto:225067234@students.na", ft.Icons.EMAIL),
-        ("GitHub", "github.com/yourusername", "https://github.com/yourusername", ft.Icons.CODE),
-        ("LinkedIn", "linkedin.com/in/yourprofile", "https://linkedin.com/in/yourprofile", ft.Icons.PERSON)
+        ("GitHub", "https://github.com/yourusername", "https://github.com/yourusername", ft.Icons.CODE),
+        ("LinkedIn", "https://linkedin.com/in/yourprofile", "https://linkedin.com/in/yourprofile", ft.Icons.PERSON)
     ]
 
     cards = []

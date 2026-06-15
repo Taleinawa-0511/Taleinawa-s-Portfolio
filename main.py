@@ -12,7 +12,7 @@ from pages.sidebar import sidebar
 def main(page: ft.Page):
 
     page.title = "Web Portfolio"
-    page.scroll = "auto"
+    page.scroll = ft.ScrollMode.AUTO
 
     header = ft.Row([
         ft.Column([ft.Text("Taleinawa Haipinge", size=18, weight=ft.FontWeight.BOLD), ft.Text("Web Portfolio", size=12, color="#666666")]),
@@ -68,4 +68,4 @@ def main(page: ft.Page):
         ], spacing=12)
     )
 
-ft.app(target=main)
+ft.run(main)

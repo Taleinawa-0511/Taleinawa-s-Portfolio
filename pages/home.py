@@ -17,7 +17,10 @@ def home_page():
             ft.Container(ft.Text("MATLAB", size=12), padding=ft.Padding(6, 4), bgcolor="#eef5ff", border_radius=6),
             ft.Container(ft.Text("Flet", size=12), padding=ft.Padding(6, 4), bgcolor="#eef5ff", border_radius=6),
         ], spacing=8),
-        ft.Row([ft.ElevatedButton("View Projects"), ft.ElevatedButton("Contact", on_click=lambda e: e.page.launch_url('mailto:225067234@students.na'))], spacing=12)
+        ft.Row([
+            ft.ElevatedButton("View Projects", on_click=lambda e: e.page.launch_url('https://github.com/Taleinawa-0511')),
+            ft.ElevatedButton("Contact", on_click=lambda e: e.page.launch_url('mailto:225067234@students.na'))
+        ], spacing=12)
     ], spacing=8, alignment=ft.MainAxisAlignment.START)
 
     hero = ft.Card(
